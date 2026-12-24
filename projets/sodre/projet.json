@@ -1,0 +1,291 @@
+{
+ "nom": "SODRE",
+ "lieu": "LAYE",
+ "rapport": {
+  "maitre_ouvrage": "FAO",
+  "bureau": "KEP",
+  "auteur": "KINDA",
+  "verificateur": "SORE",
+  "reference": "",
+  "indice": ""
+ },
+ "entrees": {
+  "population_ref": [
+   [
+    "5000",
+    ""
+   ]
+  ],
+  "annee_ref": [
+   [
+    "2019",
+    "RGPH 2019"
+   ]
+  ],
+  "horizon": [
+   [
+    "2050",
+    ""
+   ]
+  ],
+  "taux": [
+   [
+    "0,1",
+    ""
+   ]
+  ],
+  "taux_desserte": [
+   [
+    "1",
+    "Hypothèse"
+   ]
+  ],
+  "conso_l_hab_j": [
+   [
+    "25",
+    "Décret 2019-0204, annexe 2"
+   ]
+  ],
+  "coef_pertes": [
+   [
+    "1,1",
+    "Hypothèse"
+   ]
+  ],
+  "coef_pj": [
+   [
+    "2.5",
+    "Hypothèse"
+   ]
+  ],
+  "coef_ph": [
+   [
+    "2,5",
+    "Hypothèse"
+   ]
+  ],
+  "debit_forage_m3h": [
+   [
+    "5",
+    ""
+   ]
+  ],
+  "niveau_dynamique_m": [
+   [
+    "150",
+    ""
+   ]
+  ],
+  "cote_forage_m": [
+   [
+    "200",
+    ""
+   ]
+  ],
+  "heures_pompage": [
+   [
+    "8",
+    "Hypothèse"
+   ]
+  ],
+  "longueur_refoul_m": [
+   [
+    "199",
+    ""
+   ]
+  ],
+  "cote_trop_plein_m": [
+   [
+    "199",
+    ""
+   ]
+  ],
+  "volume_reservoir_m3": [
+   [
+    "50",
+    ""
+   ]
+  ],
+  "pression_min_m": [
+   [
+    "10",
+    "Décret 2019-0204, annexe 1"
+   ]
+  ],
+  "coef_singulieres": [
+   [
+    "1,2",
+    "Hypothèse"
+   ]
+  ],
+  "hazen_williams": [
+   [
+    "150",
+    "PVC"
+   ]
+  ],
+  "rendement_pompe": [
+   [
+    "0,55",
+    "Hypothèse"
+   ]
+  ],
+  "poteau_ep_mm": [
+   [
+    "6,3",
+    "Hypothèse"
+   ]
+  ],
+  "contreventement": [
+   [
+    "oui",
+    "Hypothèse"
+   ]
+  ],
+  "vent_q_daN_m2": [
+   [
+    "70",
+    "Hypothèse"
+   ]
+  ],
+  "sol_ELU_MPa": [
+   [
+    "0.2",
+    ""
+   ]
+  ],
+  "irradiation": [
+   [
+    "4,9",
+    "Estimation Gaoua, août"
+   ]
+  ],
+  "heures_solaire": [
+   [
+    "6",
+    "Hypothèse"
+   ]
+  ],
+  "rendement_chaine": [
+   [
+    "0,337",
+    "0,8 x 0,9 x 0,85 x 0,55"
+   ]
+  ],
+  "groupe_surcharge": [
+   [
+    "2",
+    "Hypothèse"
+   ]
+  ],
+  "groupe_declassement": [
+   [
+    "0,95",
+    "Hypothèse"
+   ]
+  ],
+  "gasoil_l_kWh": [
+   [
+    "0,35",
+    "Hypothèse"
+   ]
+  ]
+ },
+ "reseau": {
+  "cote_eau_min": "",
+  "noeuds": [
+   [
+    "CE",
+    "0",
+    "0",
+    "",
+    ""
+   ]
+  ],
+  "tuyaux": [
+   [
+    "",
+    "",
+    "",
+    "63"
+   ]
+  ]
+ },
+ "chateau": {
+  "D": "3",
+  "sous_cuve": "11",
+  "d_poteau": "320",
+  "e_tole": "5",
+  "H": ""
+ },
+ "pompe": {
+  "nom": "",
+  "q1": "",
+  "h1": "",
+  "q2": "",
+  "h2": "",
+  "etages": ""
+ },
+ "energie": {
+  "module_Wc": "320",
+  "module_V": "38,5",
+  "module_prix": "280000",
+  "prix_batterie": "1140000",
+  "prix_onduleur_kW": "193000",
+  "prix_gasoil": "750",
+  "source_prix": ""
+ },
+ "postes": [
+  [
+   "Amenée, installation et repli",
+   ""
+  ],
+  [
+   "Captage et équipements d'exhaure",
+   ""
+  ],
+  [
+   "Énergie solaire, hors modules",
+   ""
+  ],
+  [
+   "Énergie thermique",
+   ""
+  ],
+  [
+   "Réservoir",
+   ""
+  ],
+  [
+   "Conduites, hors refoulement",
+   ""
+  ],
+  [
+   "Robinetterie et bouchons",
+   ""
+  ],
+  [
+   "Points de desserte",
+   ""
+  ],
+  [
+   "Essais, local et clôture",
+   ""
+  ]
+ ],
+ "conformite": {
+  "milieu": "rural",
+  "taille_menage": "5,6",
+  "geologie": "socle",
+  "distance_max_m": "",
+  "perimetre_cloture": "",
+  "analyses": {
+   "arsenic_mg_l": "",
+   "fluorures_mg_l": "",
+   "nitrates_mg_l": "",
+   "nitrites_mg_l": "",
+   "ecoli_100ml": ""
+  }
+ },
+ "decisions": {}
+}

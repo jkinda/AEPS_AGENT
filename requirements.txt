@@ -1,0 +1,7 @@
+wntr
+anthropic
+ezdxf
+matplotlib
+python-docx
+reportlab
+pypdf
