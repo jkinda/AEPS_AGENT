@@ -1,0 +1,1 @@
+Posez ici vos dalles SRTM (par exemple N09W003.hgt) pour lire les altitudes sans Internet.
