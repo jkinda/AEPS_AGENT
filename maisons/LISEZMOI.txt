@@ -1,0 +1,3 @@
+Si OpenStreetMap ne montre pas les maisons du village, posez ici un fichier CSV de bâtiments (.csv ou .csv.gz).
+Google Open Buildings convient : https://sites.research.google/open-buildings/ (fichier « points » de la zone, licence CC BY 4.0 ou ODbL).
+Le fichier doit avoir les colonnes latitude et longitude. L'outil ne garde que les bâtiments proches du village.
